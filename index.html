@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./normalize.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h1>Web<span>Studio</span></h1>
+        </div>
+        <nav class="main-nav">
+          <ul class="ul">
+            <li><a href="#" class="nav-link">Студія</a></li>
+            <li><a href="./portfolio.html" class="nav-link">Портфоліо</a></li>
+            <li><a href="#" class="nav-link">Контакти</a></li>
+          </ul>
+        </nav>
+        <nav class="contact-info">
+          <div class="letter"></div>
+          <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+          <div class="phone"></div>
+          <a href="tel:+380961111111">+38 096 111 11 11</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>ЕФЕКТИВНІ РІШЕННЯ ДЛЯ <br />ВАШОГО БІЗНЕСУ</h1>
+
+          <button data-modal-open class="posluga">Замовити послугу</button>
+        </div>
+        <div class="window is-hidden" data-modal>
+          <div class="window-center">
+            <div class="block">
+              <button class="close" data-modal-close></button>
+              <h2>Залиште свої дані, ми вам передзвонимо</h2>
+
+              <p>Ім'я</p>
+              <input type="text" />
+              <p>Телефон</p>
+              <input type="tel" />
+              <p>Пошта</p>
+              <input type="email" />
+              <p>Коментар</p>
+              <input type="text" class="coment" />
+              <input type="checkbox" class="dog" />
+              <span class="dog-text"
+                >Погоджуюся з розсилкою та приймаю
+                <span class="dog-span"
+                  ><a href="">Умови договору</a></span
+                ></span
+              >
+
+              <button class="sent">Відправити</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="abilities">
+        <div class="container">
+          <div class="item">
+            <div class="svg1">
+              <img
+                class="svg2"
+                src="symboldefts.svg/antena.svg"
+                alt="anten.svg"
+              />
+            </div>
+            <h3>Увага до деталей</h3>
+            <p>
+              Ідейні міркування, і навіть початок повсякденної роботи з
+              формування
+              <br />
+              позиції.
+            </p>
+          </div>
+          <div class="item">
+            <div class="svg1">
+              <img
+                class="svg2"
+                src="symboldefts.svg/clock.svg"
+                alt="clock.svg"
+              />
+            </div>
+            <h3>Пунктуальність</h3>
+            <p>
+              Завдання організації, особливо рамки і місце навчання кадрів тягне
+              у себе.
+            </p>
+          </div>
+          <div class="item">
+            <div class="svg1">
+              <img
+                class="svg2"
+                src="symboldefts.svg/diagram.svg"
+                alt="diagram.svg"
+              />
+            </div>
+            <h3>Планування</h3>
+            <p>
+              Так само консультація з широким активом значною мірою зумовлює.
+            </p>
+          </div>
+          <div class="item">
+            <div class="svg1">
+              <img
+                class="svg2"
+                src="symboldefts.svg/astronaut.svg"
+                alt="astro.svg"
+              />
+            </div>
+            <h3>Сучасні технології</h3>
+            <p>
+              Значимість цих проблем настільки очевидна, що реалізація планових
+              завдань.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="services">
+        <h2>Чим ми займаємося</h2>
+        <div class="service">
+          <img src="./Img-web/img.png" alt="Service1" />
+          <div class="svr1"><p class="svr1p">Десктопні додатки</p></div>
+        </div>
+        <div class="service">
+          <img src="./Img-web/img(1).png" alt="Service2" />
+          <div class="svr1"><p class="svr1p">Мобільні додатки</p></div>
+        </div>
+        <div class="service">
+          <img src="./Img-web/box3.png" alt="Service3" />
+          <div class="svr1"><p class="svr1p">Дизайнерські рішення</p></div>
+        </div>
+      </section>
+      <section class="team">
+        <h2>Наша команда</h2>
+        <div class="team-member">
+          <img src="./Img-web/img.jpg" alt="ІгорДем'яненко" />
+          <h3>Ігор Дем'яненко</h3>
+          <p>Product Designer</p>
+          <div class="social-box">
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="./Img-web/img(1).jpg" alt="ОльгаРєпіна" />
+          <h3>Ольга Рєпіна</h3>
+          <p>Frontend Developer</p>
+          <div class="social-box">
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="./Img-web/img(2).jpg" alt="МиколаТарасов" />
+          <h3>Микола Тарасов</h3>
+          <p>Marketing</p>
+          <div class="social-box">
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="./Img-web/img(3).jpg" alt="МихайлоЄрмаков" />
+          <h3>Михайло Єрмаков</h3>
+          <p>UI Designer</p>
+          <div class="social-box">
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+            <div class="social-items"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="clients">
+        <div>
+          <h1 class="client-title">Постійні клієнти</h1>
+          <div class="client">
+            <div class="client-svg client-svg1"></div>
+            <div class="client-svg client-svg2"></div>
+            <div class="client-svg client-svg3"></div>
+            <div class="client-svg client-svg4"></div>
+            <div class="client-svg client-svg5"></div>
+            <div class="client-svg client-svg6"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-social"></div>
+      <div class="container">
+        <div class="logo">
+          <h1>Web<span>Studio</span></h1>
+
+          <p>м. Київ, пр-т Лесі Українки, 26</p>
+          <p>
+            <a href="info@devstudio.com" class="footer-link"
+              >info@devstudio.com</a
+            >
+          </p>
+          <p>
+            <a href="+380961111111" class="footer-link">+38 096 111 11 11</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-social">
+        <h3 class="footer-join">приєднуйтесь</h3>
+        <div class="footer-item footer-social-item1"></div>
+        <div class="footer-item footer-social-item2"></div>
+        <div class="footer-item footer-social-item3"></div>
+        <div class="footer-item footer-social-item4"></div>
+      </div>
+      <div class="e-mail-box">
+        <h3 class="e-title">Підпишіться на розсилку</h3>
+        <input type="email" class="e-input" />
+        <button class="e-button">
+          <p class="button-a">Підписатися</p>
+          <img
+            src="symboldefts.svg/iconsend.svg"
+            class="button-icon"
+            alt="img"
+          />
+        </button>
+      </div>
+    </footer>
+
+    <script src="./js/modal.js"></script>
+  </body>
+</html>
